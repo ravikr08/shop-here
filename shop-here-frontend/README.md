@@ -1,8 +1,41 @@
-# React + Vite
+# Shop Here — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The frontend for the **Shop Here** e-commerce application. It is a React single-page application built with Vite and uses React Router for navigation and Zustand for client-side state.
 
-Currently, two official plugins are available:
+For the complete application overview, backend setup, database notes, and end-to-end development instructions, see the [root project README](../README.md).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Stack
+
+- React 19
+- Vite
+- React Router
+- Zustand
+- Tailwind CSS
+- React Slick / Slick Carousel
+
+## Run the Frontend
+
+From this directory:
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints the local development URL in the terminal.
+
+Before testing API-backed features, make sure the backend is running and the frontend API base URL points to the correct backend address.
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the production frontend |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Related
+
+- [Root project documentation](../README.md)
+- [Backend source](../shop-here-backend/)
